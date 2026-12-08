@@ -1,0 +1,12 @@
+# Abaikan semua di root
+/*
+
+# Kecuali source yang dibutuhkan portofolio
+!.gitignore
+!index.html
+!css/
+!js/
+
+# Sampah OS/editor di mana pun
+**/Thumbs.db
+**/.DS_Store

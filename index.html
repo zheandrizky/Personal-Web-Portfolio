@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zheand Rizky Pranasyach — Full Stack Developer</title>
+  <meta name="description" content="Portofolio Zheand Rizky Pranasyach — Full Stack Developer (PHP & JavaScript). Lulusan Sistem Informasi UPN Veteran Jawa Timur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%2312181F' stroke='%237BCAE5' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%237BCAE5'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda">
+        <svg class="brand-knot" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M20 4 L36 20 L20 36 L4 20 Z" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M20 10 L30 20 L20 30 L10 20 Z" stroke="currentColor" stroke-width="1.2" opacity=".7"/>
+          <circle cx="20" cy="20" r="3" fill="currentColor"/>
+        </svg>
+        <span>Zheand<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#keahlian" class="nav-link">Keahlian</a>
+        <a href="#proyek" class="nav-link">Proyek</a>
+        <a href="#pengalaman" class="nav-link">Pengalaman</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="beranda">
+      <svg class="bamboo bamboo-left" viewBox="0 0 200 800" fill="none" aria-hidden="true">
+        <g stroke="#7BCAE5" stroke-width="3">
+          <path d="M60 800 V640 M60 620 V460 M60 440 V280 M60 260 V100"/>
+          <path d="M56 640 h8 M56 460 h8 M56 280 h8 M56 100 h8" stroke-width="5"/>
+          <path d="M130 800 V700 M130 680 V540 M130 520 V380 M130 360 V220"/>
+          <path d="M126 700 h8 M126 540 h8 M126 380 h8" stroke-width="5"/>
+        </g>
+        <g fill="#7BCAE5">
+          <path d="M60 300 Q110 270 150 285 Q110 305 60 300Z"/>
+          <path d="M60 310 Q105 320 135 350 Q95 340 60 310Z"/>
+          <path d="M60 140 Q100 105 140 110 Q105 140 60 140Z"/>
+          <path d="M130 420 Q175 390 200 400 Q170 425 130 420Z"/>
+          <path d="M130 430 Q170 445 190 475 Q155 460 130 430Z"/>
+          <path d="M130 260 Q165 230 195 235 Q165 262 130 260Z"/>
+        </g>
+      </svg>
+      <svg class="bamboo bamboo-right" viewBox="0 0 200 800" fill="none" aria-hidden="true">
+        <g stroke="#7BCAE5" stroke-width="3">
+          <path d="M140 800 V660 M140 640 V480 M140 460 V300 M140 280 V120"/>
+          <path d="M136 660 h8 M136 480 h8 M136 300 h8" stroke-width="5"/>
+          <path d="M70 800 V720 M70 700 V560 M70 540 V400"/>
+          <path d="M66 720 h8 M66 560 h8" stroke-width="5"/>
+        </g>
+        <g fill="#7BCAE5">
+          <path d="M140 340 Q95 310 55 320 Q95 345 140 340Z"/>
+          <path d="M140 350 Q100 365 75 395 Q110 380 140 350Z"/>
+          <path d="M140 160 Q105 130 70 135 Q105 162 140 160Z"/>
+          <path d="M70 460 Q30 435 5 445 Q35 468 70 460Z"/>
+          <path d="M70 470 Q35 490 20 520 Q50 500 70 470Z"/>
+        </g>
+      </svg>
+
+      <div class="silk-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <p class="hero-kicker reveal">Full Stack Developer · PHP &amp; JavaScript</p>
+        <h1 class="hero-title reveal">Zheand Rizky<br /><span class="hero-surname">Pranasyach</span></h1>
+        <p class="hero-sub reveal">
+          Membangun aplikasi web yang andal dan praktis — dari Laravel hingga Next.js,
+          dari REST API hingga basis data relasional. Tenang di permukaan, presisi di setiap baris kode.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+          <a href="#kontak" class="btn btn-ghost">Hubungi Saya</a>
+        </div>
+        <div class="hero-socials reveal">
+          <a href="https://github.com/zheandrizky" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/zheandrizky/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ TENTANG ============ -->
+    <section class="section" id="tentang">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">01 · Tentang</p>
+          <h2 class="section-title">Di Balik Layar</h2>
+        </div>
+        <div class="about-grid">
+          <article class="glass about-main reveal">
+            <p>
+              Saya lulusan <strong>Sistem Informasi, UPN "Veteran" Jawa Timur</strong> dengan
+              minat membangun aplikasi web yang andal dan praktis. Fokus saya ada pada
+              <strong>Full Stack Development</strong> dan <strong>Software Engineering</strong> —
+              berpengalaman dengan PHP, Laravel, CodeIgniter, dan JavaScript, serta membangun
+              aplikasi modern dengan Next.js, Express.js, dan RESTful API.
+            </p>
+            <p>
+              Pernah menjadi bagian dari <strong>Bangkit Academy Machine Learning Cohort</strong>,
+              dan kini terus mengasah kemampuan engineering sambil menjelajahi teknologi baru.
+            </p>
+            <p class="about-motto">"Building, learning, and improving one project at a time."</p>
+          </article>
+          <div class="about-side">
+            <div class="glass stat-card reveal">
+              <span class="stat-number">6+</span>
+              <span class="stat-label">Proyek Web</span>
+            </div>
+            <div class="glass stat-card reveal">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Teknologi Dikuasai</span>
+            </div>
+            <div class="glass stat-card reveal">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Sertifikasi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KEAHLIAN ============ -->
+    <section class="section" id="keahlian">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">02 · Keahlian</p>
+          <h2 class="section-title">Perangkat Andalan</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="glass skill-card reveal">
+            <h3>Bahasa</h3>
+            <ul class="chips">
+              <li>PHP</li><li>JavaScript</li><li>Python</li><li>Dart</li><li>SQL</li><li>HTML &amp; CSS</li>
+            </ul>
+          </article>
+          <article class="glass skill-card reveal">
+            <h3>Framework &amp; Library</h3>
+            <ul class="chips">
+              <li>Laravel</li><li>CodeIgniter</li><li>Next.js</li><li>Express.js</li><li>React</li><li>Flutter</li><li>Bootstrap</li>
+            </ul>
+          </article>
+          <article class="glass skill-card reveal">
+            <h3>Database &amp; Tools</h3>
+            <ul class="chips">
+              <li>PostgreSQL</li><li>MySQL</li><li>Prisma</li><li>REST API</li><li>Git</li><li>TensorFlow</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYEK ============ -->
+    <section class="section" id="proyek">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">03 · Proyek</p>
+          <h2 class="section-title">Karya Pilihan</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="glass project-card project-featured reveal">
+            <div class="project-top">
+              <span class="project-index">P·01</span>
+              <span class="badge-featured">Unggulan</span>
+            </div>
+            <h3>LMS — BeData Academy</h3>
+            <p>
+              Learning Management System dengan materi, tugas, kuis, dan penilaian.
+              Fitur berbasis peran untuk Curriculum Developer, Mentor, dan Siswa —
+              lengkap dengan gamifikasi XP, leaderboard, dan pelacakan progres.
+            </p>
+            <ul class="chips chips-sm">
+              <li>Next.js</li><li>Express.js</li><li>Prisma</li><li>PostgreSQL</li>
+            </ul>
+          </article>
+
+          <article class="glass project-card reveal">
+            <div class="project-top"><span class="project-index">P·02</span></div>
+            <h3>OJT · Web-Report</h3>
+            <p>
+              Aplikasi manajemen magang: pendaftaran, data peserta, monitoring kegiatan,
+              unggah dokumen, input nilai, hingga pembuatan laporan PDF otomatis.
+            </p>
+            <ul class="chips chips-sm">
+              <li>PHP</li><li>CodeIgniter 3</li><li>Bootstrap</li><li>JavaScript</li>
+            </ul>
+            <a class="project-link" href="https://github.com/zheandrizky/WebReport" target="_blank" rel="noopener noreferrer">Lihat repositori →</a>
+          </article>
+
+          <article class="glass project-card reveal">
+            <div class="project-top"><span class="project-index">P·03</span></div>
+            <h3>Sikopsi</h3>
+            <p>
+              Sistem informasi koperasi desa untuk mendukung operasional dan proses
+              administrasi koperasi secara digital.
+            </p>
+            <ul class="chips chips-sm">
+              <li>JavaScript</li><li>Web App</li>
+            </ul>
+            <a class="project-link" href="https://github.com/zheandrizky/Sikopsi" target="_blank" rel="noopener noreferrer">Lihat repositori →</a>
+          </article>
+
+          <article class="glass project-card reveal">
+            <div class="project-top"><span class="project-index">P·04</span></div>
+            <h3>Warcoff</h3>
+            <p>
+              Aplikasi manajemen transaksi pembeli — pencatatan dan pengelolaan
+              transaksi warung secara efisien.
+            </p>
+            <ul class="chips chips-sm">
+              <li>CSS</li><li>Web App</li>
+            </ul>
+            <a class="project-link" href="https://github.com/zheandrizky/Warcoff" target="_blank" rel="noopener noreferrer">Lihat repositori →</a>
+          </article>
+
+          <article class="glass project-card reveal">
+            <div class="project-top">
+              <span class="project-index">P·05</span>
+              <span class="badge-new">Baru</span>
+            </div>
+            <h3>360° Virtual Tour</h3>
+            <p>
+              Tur virtual 360° SMK Antartika 2 Sidoarjo — menjelajahi lingkungan sekolah
+              langsung dari browser.
+            </p>
+            <ul class="chips chips-sm">
+              <li>CSS</li><li>Virtual Tour</li>
+            </ul>
+            <a class="project-link" href="https://github.com/zheandrizky/360-Virtual-Tour-SMK-Antartika-2-Sidoarjo" target="_blank" rel="noopener noreferrer">Lihat repositori →</a>
+          </article>
+
+          <article class="glass project-card reveal">
+            <div class="project-top"><span class="project-index">P·06</span></div>
+            <h3>PenilaianGuru</h3>
+            <p>
+              Aplikasi penilaian guru untuk merekap dan mengelola evaluasi kinerja
+              pengajaran secara terstruktur.
+            </p>
+            <ul class="chips chips-sm">
+              <li>HTML</li><li>Web App</li>
+            </ul>
+            <a class="project-link" href="https://github.com/zheandrizky/PenilaianGuru" target="_blank" rel="noopener noreferrer">Lihat repositori →</a>
+          </article>
+        </div>
+        <p class="projects-more reveal">
+          Masih banyak eksperimen lain — dari Flutter hingga machine learning — di
+          <a href="https://github.com/zheandrizky?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub saya</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ PENGALAMAN ============ -->
+    <section class="section" id="pengalaman">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">04 · Perjalanan</p>
+          <h2 class="section-title">Pengalaman &amp; Sertifikasi</h2>
+        </div>
+        <div class="journey-grid">
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <h3>Web Developer — CV Purnama Kreativa</h3>
+              <p>
+                Mengembangkan fitur aplikasi web dengan PHP &amp; CodeIgniter 3,
+                fungsionalitas berbasis database, pelaporan, pengujian fungsional,
+                dan perbaikan bug berdasarkan umpan balik.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h3>Machine Learning Cohort — Bangkit Academy</h3>
+              <p>
+                Program pembelajaran machine learning yang didukung Google, Tokopedia,
+                Gojek, dan Traveloka. Eksplorasi konsep ML dan pengembangan teknologi kolaboratif.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h3>S1 Sistem Informasi — UPN "Veteran" Jawa Timur</h3>
+              <p>
+                Fondasi rekayasa perangkat lunak, basis data, dan analisis sistem
+                informasi.
+              </p>
+            </div>
+          </div>
+          <div class="cert-list">
+            <article class="glass cert-card reveal">
+              <h4>Machine Learning Specialization</h4>
+              <p>Stanford University &amp; DeepLearning.AI</p>
+            </article>
+            <article class="glass cert-card reveal">
+              <h4>TensorFlow: Introduction to TensorFlow for AI, ML, and Deep Learning</h4>
+              <p>DeepLearning.AI</p>
+            </article>
+            <article class="glass cert-card reveal">
+              <h4>Belajar Analisis Data dengan Python</h4>
+              <p>Dicoding Indonesia</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAK ============ -->
+    <section class="section section-contact" id="kontak">
+      <div class="container">
+        <div class="glass contact-card reveal">
+          <svg class="contact-knot" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M20 4 L36 20 L20 36 L4 20 Z" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M20 10 L30 20 L20 30 L10 20 Z" stroke="currentColor" stroke-width="1" opacity=".7"/>
+            <circle cx="20" cy="20" r="3" fill="currentColor"/>
+          </svg>
+          <p class="kicker">05 · Kontak</p>
+          <h2 class="section-title">Mari Terhubung</h2>
+          <p class="contact-sub">
+            Terbuka untuk kolaborasi, peluang kerja, atau sekadar berdiskusi soal teknologi.
+          </p>
+          <div class="hero-actions">
+            <a href="https://www.linkedin.com/in/zheandrizky/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">LinkedIn</a>
+            <a href="https://github.com/zheandrizky" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Zheand Rizky Pranasyach</p>
+      <p class="footer-note">Malam bersalju · aksen cyan · dibangun dengan presisi</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
